@@ -1,0 +1,345 @@
+* {
+    margin: 0px;
+    padding: 0%;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.bg-img {
+    background-image: url(images/bg\ img\ zomato.avif);
+    height: 530px;
+    width: 100%;
+    background-size: cover;
+    margin-bottom: 40px;
+}
+
+.navbar {
+    height: 100px;
+    display: flex;
+    padding-top: 20px;
+}
+
+.nav-text {
+    font-size: 14px;
+    font-weight: 550;
+    margin-left: 160px;
+    padding-top: 25px;
+    height: 100px;
+    display: flex;
+    width: 40%;
+}
+
+.nav-text p {
+    margin-left: 5px;
+    width: 50%;
+}
+
+.options {
+    font-size: 18px;
+    font-weight: lighter;
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.options a {
+    text-decoration: none;
+    margin-left: 30px;
+}
+
+.head1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+}
+
+.logo {
+    background-image: url(images/zomato\ logo.avif);
+    height: 60px;
+    width: 300px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.head2 {
+    height: 80px;
+    font-size: 36px;
+    font-weight: lighter;
+    padding-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.head3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.location {
+    height: 53px;
+    width: 235px;
+    border-top-left-radius: 7px;
+    border-bottom-left-radius: 7px;
+    text-align: center;
+    color: grey;
+}
+
+.search-icon {
+    height: 51px;
+    background-color: white;
+    border: 0px;
+    margin-left: -1px;
+    width: 40px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.fa-magnifying-glass {
+    color: gray;
+    font-size: 20px;
+    opacity: 0.6;
+}
+
+.search {
+    height: 51px;
+    width: 485px;
+    border-top-right-radius: 7px;
+    border-bottom-right-radius: 7px;
+    border: 0px;
+    margin-left: -1px;
+    color: black;
+    font-size: 14px;
+}
+
+
+/**hero section**/
+
+
+.hero-section {
+    height: 260px;
+    margin: 0px 150px 0px 150px;
+    padding-top: 10px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.img1 {
+    background-image: url(images/img1\ zomato.avif);
+    height: 180px;
+    width: 350px;
+    background-size: contain;
+    align-items: end;
+    border-radius: 12px;
+    transition: width 1s, height 1s;
+}
+
+.text {
+    color: black;
+}
+
+.content1 {
+    background-color: white;
+    border: 1px solid rgb(232, 232, 232);
+    margin-top: 162px;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+.text {
+    margin-left: 10px;
+}
+
+.one {
+    font-size: 20px;
+    color: #363636;
+    margin-top: 20px;
+    font-weight: 500;
+}
+
+.two {
+    font-size: 16px;
+    color: #4f4f4f;
+    margin-bottom: 20px;
+
+}
+
+.img2 {
+    background-image: url(images/img2\ zomato.avif);
+    height: 180px;
+    width: 350px;
+    background-size: contain;
+    align-items: end;
+    border-radius: 12px;
+    transition: width 1s, height 1s;
+}
+
+.img3 {
+    background-image: url(images/img3\ zomato.jpeg);
+    height: 180px;
+    width: 350px;
+    background-size: contain;
+    align-items: end;
+    border-radius: 12px;
+    transition: width 1s, height 1s;
+}
+
+.hero-section :hover {
+    height: 200px;
+    width: 370px;
+}
+
+
+.zomato-app {
+    height: 480px;
+    background-color: #fffbf7;
+    margin-top: 100px;
+    display: flex;
+
+}
+
+.mobile img {
+    height: 400px;
+    width: 300px;
+    margin: 30px 20px 30px 350px;
+}
+
+.promotion {
+    margin-right: 400px;
+}
+
+.big-text {
+    font-size: 44px;
+}
+
+.small-text {
+    font-size: 16px;
+    color: #363636;
+    font-weight: lighter;
+}
+
+.promotion-box {
+    margin-top: 30px;
+    margin-left: 10px;
+    color: black;
+    display: flex;
+    gap: 20px;
+    font-size: 18px;
+}
+
+.textbox {
+    display: flex;
+}
+
+.PHN {
+    height: 48px;
+    width: 292px;
+    color: gray;
+    margin: 20px 0px 0px 13px;
+    font-size: 18px;
+    opacity: 0.5;
+    border-radius: 6px;
+}
+
+button {
+    height: 50px;
+    width: 150px;
+    background-color: #ef4f5f;
+    margin: 20px 0px 0px 13px;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.download {
+    margin: 30px 0px 30px 13px;
+}
+
+.download p {
+    font-size: 14px;
+    color: grey;
+    opacity: 0.8;
+}
+
+.app {
+    height: 40px;
+    width: 137px;
+    margin-left: 15px;
+}
+
+.apps {
+    display: flex;
+    flex-direction: row;
+}
+
+/**footer**/
+
+
+footer {
+    height: 550px;
+    background-color: #fafafa;
+}
+
+.foot-main {
+    margin: 0px 200px 70px 200px;
+    padding-top: 70px;
+    border-bottom: 1px solid #bbbbbb;
+}
+
+.foot-nav {
+    display: flex;
+    justify-content: space-around;
+}
+
+.foot-nav-logo {
+    width: 75%;
+}
+
+.foot-nav-logo img {
+    height: 30px;
+    width: 130px;
+}
+
+.country {
+    color: black;
+    height: 39px;
+    width: 110px;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-right: 20px;
+}
+
+.LANG {
+    color: black;
+    height: 39px;
+    width: 110px;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.info {
+    padding-top: 30px;
+    line-height: 2em;
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 60px;
+}
+
+.info p {
+    color: black;
+}
+
+.info a {
+    color: #696969;
+    display: flex;
+    font-weight: lighter;
+}
+
+.copyright {
+    margin: 0px 200px 40px 200px;
+    color: #4f4f4f;
+    font-size: 12px;
+}
